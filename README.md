@@ -1,6 +1,6 @@
 <p align="center">
   <img src="assets/wordmark.svg" alt="Waveguide" width="720"><br>
-  <strong>Steer the swarm</strong>
+  <strong>STEER THE SWARM</strong>
 </p>
 
 Waveguide (formerly **WorkflowRSI**) is a collection of skills and command-line tools for getting Codex, Claude, and Gemini to work together on your projects. The code is now private. This page is a showcase of what Waveguide does.
