@@ -13,7 +13,7 @@ You give your best agent a task. It picks models for each part and then members 
 
 Waveguide's **Superswarm** can handle dozens of independent tasks without ever overloading your lead agent. Each builder gets its own copy of the project.
 
-As each build finishes, a reviewer from another vendor can check it without seeing the author's reasoning. Every finding needs a file, a line, and reproducible proof.
+As each build finishes, a reviewer from another vendor checks it against your own intent, not the builder's. Every finding needs a file, a line, and reproducible proof.
 
 Waveguide tests the combined result. The selected commits land together or none do.
 
