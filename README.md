@@ -19,7 +19,7 @@ Waveguide tests the combined result. The selected commits land together or none 
 
 ## Automated human-led design tools
 
-Waveguide steers the best design models in parallel, staying away from slop, to help you create things faster. By default, you make the decisions in each iteration round.
+Waveguide steers the best design models in parallel, staying away from slop, to help you focus on creation. By default, you make the decisions in each iteration round.
 
 ![Evolution of the Waveguide logo and wordmark across 18 boards and three providers, with each step labelled with the model or models behind it](assets/logo-evolution.png)
 
