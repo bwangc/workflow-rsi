@@ -1,34 +1,40 @@
 <p align="center">
-  <img src="assets/wordmark.svg" alt="Waveguide" width="720">
+  <img src="assets/wordmark.svg" alt="Waveguide" width="720"><br>
+  <strong>Steer the swarm</strong>
 </p>
 
-<h3 align="center">STEER THE SWARM</h3>
+Waveguide (formerly **WorkflowRSI**) is a collection of skills and command-line tools for getting Claude, GPT, and Gemini to work together on your projects. The code is now private. This page is a showcase of what Waveguide does.
 
-Waveguide gets Claude, GPT, and Gemini to work together on the same project. It's a lightweight set of skills and command-line tools that runs inside T3 Code, Claude Code, Codex, and Antigravity, or from a plain terminal.
+It's for people who already use coding agents and want more parallel work without losing control of quality.
 
-It started out here as WorkflowRSI. The code is private now, so this page is the tour.
+You give your agent a task. It picks models for each part, writes the briefs, and checks the result. Behind it is a private field guide to the models, refined through real builds, bug hunts, and design work.
 
-## What it does
+## Build in parallel, review blind
 
-- **Picks the right model for the job.** Each one is good at different things and gets different things wrong. Waveguide's advice comes from testing them on real builds, bug hunts, and design work.
-- **Has rivals check the work.** Changes are reviewed by a model from another company, without hearing the author's side of the story. Findings need proof.
-- **Runs big batches.** A superswarm takes on 6 to 500 independent tasks in one go, and nothing lands on your branch until you land it.
-- **Leaves taste to you.** Models build competing designs and you compare them without knowing who made which. You pick the winner.
+A **Superswarm** runs 6 to 500 independent tasks. Each builder gets its own copy of the project.
 
-## Agents dashboard
+As each build finishes, a reviewer from another vendor checks it without seeing the author's reasoning. Every finding needs a file, a line, and reproducible proof.
 
-Every coding agent on your machine in one terminal panel: what's running, what failed, what needs you, and which usage limits are running low.
+Waveguide tests the combined result. **The selected commits land together or none do.**
 
-![The agents dashboard, showing three projects and the agents working on them](assets/dashboard.png)
+## Pick a design without knowing who made it
 
-<sub>The real dashboard, with made-up projects.</sub>
+Several builders make competing prototypes independently. Random A/B/C labels hide who built what from you and the reviewers.
 
-## Made with itself
+You steer each round and pick the winner. Waveguide can remember your taste, including ideas you rejected and why.
 
-The logo went through Waveguide too. Models from all three companies worked on it over 18 boards.
+Waveguide's first logo was picked blind from six concepts.
 
-![Evolution of the Waveguide logo](assets/logo-evolution.png)
+![Evolution of the Waveguide logo and wordmark across 18 boards and three providers, with each step labelled with the model or models behind it](assets/logo-evolution.png)
+
+## See every agent on your machine
+
+A live terminal dashboard shows coding agents from the last 24 hours, grouped by project. See what's running, what failed, and which usage limits have 30% or less left.
+
+![Agents at work, a chat waiting for your input, and one chat's checklist](assets/dashboard.png)
+
+*The dashboard is real. The projects shown are made up.*
 
 ---
 
-Made by [@bwangc](https://github.com/bwangc). The Waveguide name, logo, and wordmark are not licensed for reuse.
+The Waveguide name and logo are not licensed for reuse.
