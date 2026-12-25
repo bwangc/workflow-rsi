@@ -11,11 +11,11 @@ You give your best agent a task. It picks models for each part and then members 
 
 ## Build in parallel, review blind
 
-Waveguide's **Superswarm** can handle dozens of independent tasks without ever overloading your lead agent. Each builder gets its own copy of the project.
+Waveguide's **Superswarm** can take on dozens of independent tasks without burying your agent in logs. Each build gets its own copy of the project.
 
-As each build finishes, a reviewer from another vendor checks it against your own intent, not the builder's. Every finding needs a file, a line, and reproducible proof.
+By default as each build finishes, a reviewer from another vendor checks it against your own intent, not the builder's. Every finding needs a file, a line, and reproducible proof.
 
-Waveguide tests the combined result. The selected commits land together or none do.
+Waveguide tests the changes together before they land. If two good builds turn out to disagree, your agent figures it out.
 
 ## Automated human-led design tools
 
