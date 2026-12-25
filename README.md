@@ -15,7 +15,7 @@ Waveguide's **Superswarm** can take on dozens of independent tasks without buryi
 
 By default as each build finishes, a reviewer from another vendor checks it against your own intent, not the builder's. Every finding needs a file, a line, and reproducible proof.
 
-Waveguide tests the changes together before they land. If two good builds turn out to disagree, your agent figures it out.
+Waveguide tests the changes together before they land. If two good builds clash, your agent figures it out.
 
 ## Automated human-led design tools
 
