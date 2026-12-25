@@ -3,37 +3,31 @@
   <strong>Steer the swarm</strong>
 </p>
 
-Waveguide (formerly **WorkflowRSI**) is a collection of skills and command-line tools for getting Claude, GPT, and Gemini to work together on your projects. The code is now private. This page is a showcase of what Waveguide does.
+Waveguide (formerly **WorkflowRSI**) is a collection of skills and command-line tools for getting Codex, Claude, and Gemini to work together on your projects. The code is now private. This page is a showcase of what Waveguide does.
 
-It's for people who already use coding agents and want more parallel work without losing control of quality.
+Every model has its own idiosyncratic strengths and weaknesses, and Waveguide saves you most of the pain of managing them.
 
-You give your agent a task. It picks models for each part, writes the briefs, and checks the result. Behind it is a private field guide to the models, refined through real builds, bug hunts, and design work.
+You give your best agent a task. It picks models for each part and then members of the squad cook while keeping the others in check. Behind it is a private field guide to the models, refined through real builds, bug hunts, and design work.
 
 ## Build in parallel, review blind
 
-A **Superswarm** runs 6 to 500 independent tasks. Each builder gets its own copy of the project.
+Waveguide's **Superswarm** can handle dozens of independent tasks without ever overloading your lead agent. Each builder gets its own copy of the project.
 
-As each build finishes, a reviewer from another vendor checks it without seeing the author's reasoning. Every finding needs a file, a line, and reproducible proof.
+As each build finishes, a reviewer from another vendor can check it without seeing the author's reasoning. Every finding needs a file, a line, and reproducible proof.
 
-Waveguide tests the combined result. **The selected commits land together or none do.**
+Waveguide tests the combined result. The selected commits land together or none do.
 
-## Pick a design without knowing who made it
+## Automated human-led design tools
 
-Several builders make competing prototypes independently. Random A/B/C labels hide who built what from you and the reviewers.
-
-You steer each round and pick the winner. Waveguide can remember your taste, including ideas you rejected and why.
-
-Waveguide's first logo was picked blind from six concepts.
+Waveguide steers the best design models in parallel, staying away from slop, to help you create things faster. By default, you make the decisions in each iteration round.
 
 ![Evolution of the Waveguide logo and wordmark across 18 boards and three providers, with each step labelled with the model or models behind it](assets/logo-evolution.png)
 
 ## See every agent on your machine
 
-A live terminal dashboard shows coding agents from the last 24 hours, grouped by project. See what's running, what failed, and which usage limits have 30% or less left.
+A live, interactive terminal dashboard shows coding agents from the last 24 hours, grouped by project. See what's running, read your agents' messages, and keep track of your usage across providers.
 
 ![Agents at work, a chat waiting for your input, and one chat's checklist](assets/dashboard.png)
-
-*The dashboard is real. The projects shown are made up.*
 
 ---
 
