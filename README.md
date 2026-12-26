@@ -29,6 +29,10 @@ A live, interactive terminal dashboard shows coding agents from the last 24 hour
 
 ![Agents at work, a chat waiting for your input, and one chat's checklist](assets/dashboard.png)
 
+<p align="center">
+  <img src="assets/dashboard-thin.png" alt="The dashboard in a thin window, with every project in one column" width="392">
+</p>
+
 ---
 
 The Waveguide name and logo are not licensed for reuse.
